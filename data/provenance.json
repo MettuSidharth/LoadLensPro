@@ -1,0 +1,32 @@
+{
+  "appliance_be": {
+    "source_rows": 19735,
+    "invalid_readings": 0,
+    "source_start": "2016-01-11T17:00:00",
+    "source_end": "2016-05-27T18:00:00",
+    "hour_slots": 3290,
+    "valid_hours": 3289,
+    "missing_hours": 1,
+    "url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+    "sha256": "2fccf354445d886e7917620b0195db1f3e3e34d5a067a93b844694a4c561255a",
+    "member": "energydata_complete.csv",
+    "description": "Belgium appliance energy Wh (2016)",
+    "samples_per_hour": 6,
+    "hourly_sha256": "cb91d43c853a7fe0df4fe82fb9f00bfbb2fb20bdbf5cfc3a1174a1ced464af26"
+  },
+  "whole_home_fr": {
+    "source_rows": 2075259,
+    "invalid_readings": 25979,
+    "source_start": "2006-12-16T17:24:00",
+    "source_end": "2010-11-26T21:02:00",
+    "hour_slots": 34589,
+    "valid_hours": 34085,
+    "missing_hours": 504,
+    "url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip",
+    "sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+    "member": "household_power_consumption.txt",
+    "description": "France whole-home active energy Wh (2006\u20132010)",
+    "samples_per_hour": 60,
+    "hourly_sha256": "b64bd78d8d2a80c3fc2f3e302d8cb2507382a21827cbe40e4eaa8d7c7b08b2ec"
+  }
+}
